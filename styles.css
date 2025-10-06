@@ -1,0 +1,135 @@
+/* --- 1. Global Styles and Accessibility Reset --- */
+
+:root {
+    --primary-color: #003366; /* Deep Navy Blue */
+    --accent-color: #007BFF;  /* Bright Professional Blue */
+    --text-color: #333;
+    --background-color: #f7f9fc;
+    --border-color: #ddd;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+/* --- 2. Header and Navigation --- */
+
+.site-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.site-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+/* --- 3. Main Content Layout (CV Container) --- */
+
+.cv-container {
+    max-width: 900px; /* Optimal reading width */
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* --- 4. Section Styling --- */
+
+.section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border-left: 5px solid var(--accent-color); /* Visual emphasis for new sections */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.7rem;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* --- 5. Entry Styling (Jobs, Education, Service) --- */
+
+.entry {
+    margin-bottom: 25px;
+    padding-left: 15px; /* Indent for visual separation */
+    border-left: 2px solid var(--border-color);
+}
+
+.entry h3 {
+    font-size: 1.3rem;
+    color: var(--text-color);
+    margin-bottom: 5px;
+}
+
+.details {
+    color: #666;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.entry ul {
+    list-style: disc inside;
+    padding-left: 20px;
+}
+
+.entry ul li {
+    margin-bottom: 8px;
+}
+
+/* --- 6. Links and Interactive Elements --- */
+
+.link {
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.link:hover, .link:focus {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
+/* --- 7. Mobile Responsiveness --- */
+
+@media (max-width: 768px) {
+    .site-header h1 {
+        font-size: 2rem;
+    }
+    .tagline {
+        font-size: 1rem;
+    }
+    .cv-container {
+        margin: 20px auto;
+    }
+    .section {
+        padding: 20px;
+    }
+    .section h2 {
+        font-size: 1.5rem;
+    }
+}
